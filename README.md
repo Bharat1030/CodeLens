@@ -115,7 +115,7 @@ Install the following:
 ### 1. Clone the Repository
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Bharat1030/CodeLens.git
 cd codelens
 ```
 
@@ -295,3 +295,4 @@ npm run build
 ## Author
 
 Developed as an AI-powered codebase intelligence project.
+
